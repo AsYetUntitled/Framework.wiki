@@ -3,7 +3,7 @@
 Here, you'll find how to setup your own server, in both windows and linux environments.
 
 Before starting, you should have both life_server and Altis_Life.Altis packaged as pbo.  
-You can found it already packaged in [our releases tab] (https://github.com/ArmaLife/Framework/releases) or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
+You can found it already packaged in [our releases tab] (https://github.com/AsYetUntitled/Framework/releases) or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
 
 Also, download extDB2 from [here] (https://github.com/ArmaLife/extDB2/releases). It came with both versions ([Windows] (#windows-server) & [Linux] (#linux-server)).
   
@@ -19,7 +19,7 @@ Also, download extDB2 from [here] (https://github.com/ArmaLife/extDB2/releases).
 <b>Step 1: (Installing MySQL server)</b>  
 * Download MariaDB server, install it and take note of your root login and password.
 * After this, open HeidiSQL (Or MySQL WorkBench, or navicat... Heidi is already installed with MariaDB) and start a new session.  
-* After starting the session, go to File > Load SQL File. Then, select the [AltisLife.sql] (https://github.com/ArmaLife/Framework/blob/master/altislife.sql) file. It'll open a new tab, then, just select the play button.  
+* After starting the session, go to File > Load SQL File. Then, select the [AltisLife.sql] (https://github.com/AsYetUntitled/Framework/blob/master/altislife.sql) file. It'll open a new tab, then, just select the play button.  
 * Now, refresh it and you'll see a new database in the left, with the name "AltisLife".  
   
   
