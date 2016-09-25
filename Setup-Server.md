@@ -1,0 +1,251 @@
+### How to setup Altis Life server:
+
+Here, you'll find how to setup your own server, in both windows and linux environments.
+
+Before starting, you should have both life_server and Altis_Life.Altis packaged as pbo.  
+You can found it already packaged in [our releases tab] (https://github.com/ArmaLife/Framework/releases) or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
+
+Also, download extDB2 from [here] (https://github.com/ArmaLife/extDB2/releases). It came with both versions ([Windows] (#windows-server) & [Linux] (#linux-server)).
+  
+  
+#### Windows Server
+
+<b>Requirements: </b>
+* MySQL Server / [MariaDB Server] (https://downloads.mariadb.org) (MariaDB is recommended)
+* [Steam CMD] (https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)
+* [vc2015 redist (x86)] (https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe)
+  
+  
+<b>Step 1: (Installing MySQL server)</b>  
+* Download MariaDB server, install it and take note of your root login and password.
+* After this, open HeidiSQL (Or MySQL WorkBench, or navicat... Heidi is already installed with MariaDB) and start a new session.  
+* After starting the session, go to File > Load SQL File. Then, select the [AltisLife.sql] (https://github.com/ArmaLife/Framework/blob/master/altislife.sql) file. It'll open a new tab, then, just select the play button.  
+* Now, refresh it and you'll see a new database in the left, with the name "AltisLife".  
+  
+  
+<b>Step 2: (Installing Arma 3 Server)</b>  
+<b>This step is only needed if you don't have the Arma 3 client already installed, if so, you can use its directory.</b>  
+* Extract steamcmd to the folder where you want your arma 3 server to be installed.  
+* Now, double click on it, and it'll start to set the environment.  
+* When it finishes, you'll see a white line starting with "Steam>" in the cmd.  
+* Now do this:
+```
+Steam> login 'steamlogin' 'steampassword' 'steamguardcode'
+Steam> app_update 233780 validate
+Steam> quit
+```
+obs: steamguardcode is optional, and only for accounts with mobile guard enabled.  
+<b>Example:</b>  
+```
+Steam> login armalife 123456 qtk4c
+Steam> app_update 233780 validate
+Steam> quit
+```
+  
+  
+<b>Step 3: (Installing needed Mods/Mission)</b>  
+* After installing arma 3 server, in the folder where you put steamcmd.exe, go: <b>steamapps > common > Arma 3 Server</b>  
+* Now, create a new folder with name: <b>@life_server</b>, and inside this folder, another one with the name: <b>Addons</b>  
+* Now, go back to Arma 3 Server folder and create one more folder with the name: @extDB2  
+* It should be like that:  
+```
+Arma 3 Server
+├ @life_server
+| └ Addons
+└ @extDB2
+```
+* After this, copy the <b>life_server.pbo</b> to <b>@life_server > Addons</b> folder and the <b>Altis_Life.Altis.pbo</b> to <b>MPMissions</b> folder.  
+* And then, open the <b>extDB2-vXX.7z</b> and extract <b>@extDB2 and tbbmalloc.dll</b> in <b>Windows</b> folder to your <b>Arma 3 Server</b> folder.  
+* It should be like that:
+```
+Arma 3 Server
+├ @life_server
+| └ Addons
+|   └ life_server.pbo
+├ @extDB2
+| ├ extdb-conf.ini
+| └ extDB2.dll
+├ MPMissions
+| └ Altis_Life.Altis.pbo
+└ tbbmalloc.dll
+```
+  
+  
+<b>Step 4: (Configuring extDB)</b>  
+* Open the <b>extdb-conf.ini</b> file (Inside <b>@extDB2</b> folder)  
+* Inside it, edit this:  
+```
+[MySQL_Example]
+Type = MySQL
+Name = Database_Name
+
+Username = root
+Password = password
+
+IP = 127.0.0.1
+Port = 3306
+```
+to this:  
+```
+[altislife]
+Type = MySQL
+Name = altislife
+
+Username = MyDatabaseLogin
+Password = MyDatabasePassword
+
+IP = MyDatabaseIP
+Port = 3306
+```
+<b>Example:</b>  
+```
+[altislife]
+Type = MySQL
+Name = altislife
+
+Username = root
+Password = 123456
+
+IP = 127.0.0.1
+Port = 3306
+```
+Obs: Use 127.0.0.1 as IP if the MySQL server shares the same machine with arma3server.  
+  
+  
+<b>Step 5: (Starting server)</b>  
+* First, we need to create a batch file. For this, open the notepad, and paste this:
+```
+@echo off
+echo ==============================
+echo Starting the Altis Life Server
+echo ==============================
+echo.
+
+set svExe=arma3server.exe
+set svPort=2302
+set svMod=@life_server;@extDB2;
+
+IF not exist "basic.cfg" (
+  echo ==============================
+  echo    Creating basic.cfg file
+  echo ==============================
+  echo.
+
+  echo MaxMsgSend = 128; >> basic.cfg
+  echo MaxSizeGuaranteed = 512; >> basic.cfg
+  echo MaxSizeNonguaranteed = 256; >> basic.cfg
+  echo MinBandwidth = 131072; >> basic.cfg
+  echo MaxBandwidth = 2097152000; >> basic.cfg
+  echo MinErrorToSend = 0.001; >> basic.cfg
+  echo MinErrorToSendNear = 0.01; >> basic.cfg
+  echo MaxCustomFileSize = 1310720; >> basic.cfg
+  echo class sockets{maxPacketSize = 1400;}; >> basic.cfg
+  echo adapter=-1; >> basic.cfg
+  echo 3D_Performance=1; >> basic.cfg
+  echo Resolution_W=0; >> basic.cfg
+  echo Resolution_H=0; >> basic.cfg
+  echo Resolution_Bpp=32; >> basic.cfg
+  echo terrainGrid=25; >> basic.cfg
+  echo viewDistance=2000; >> basic.cfg
+  echo Windowed=0; >> basic.cfg
+
+  PING -n 2 127.0.0.1>nul
+)
+
+IF not exist "config.cfg" (
+  echo ==============================
+  echo    Creating config.cfg file
+  echo ==============================
+  echo.
+
+
+  echo hostName = "ArmaLife Server -- Altis"; >> config.cfg
+  echo password = ""; >> config.cfg
+  echo passwordAdmin = "123456"; >> config.cfg
+  echo serverCommandPassword = ""; >> config.cfg
+  echo logFile = ""; >> config.cfg
+  echo motd[] = { >> config.cfg
+  echo }; >> config.cfg
+  echo. >> config.cfg
+  echo motdInterval = 3; >> config.cfg
+  echo maxPlayers = 75; >> config.cfg
+  echo kickduplicate = 1; >> config.cfg
+  echo verifySignatures = 2; >> config.cfg
+  echo allowedFilePatching = 0; >> config.cfg
+  echo requiredSecureId = 0; >> config.cfg
+  echo voteMissionPlayers = 3; >> config.cfg
+  echo voteThreshold = 1.5; >> config.cfg
+  echo disableVoN = 0; >> config.cfg
+  echo vonCodecQuality = 10; >> config.cfg
+  echo persistent = 1; >> config.cfg
+  echo timeStampFormat = "none"; >> config.cfg
+  echo BattlEye = 1; >> config.cfg
+  echo. >> config.cfg
+  echo doubleIdDetected = ""; >> config.cfg
+  echo onUserConnected = ""; >> config.cfg
+  echo onUserDisconnected = ""; >> config.cfg
+  echo onHackedData = ""; >> config.cfg
+  echo onDifferentData = ""; >> config.cfg
+  echo onUnsignedData = ""; >> config.cfg
+  echo regularCheck = ""; >> config.cfg
+  echo. >> config.cfg
+  echo class Missions >> config.cfg
+  echo { >> config.cfg
+  echo  class Mission_1 >> config.cfg
+  echo  { >> config.cfg
+  echo      template = "Altis_Life.Altis"; >> config.cfg
+  echo      difficulty = "regular"; >> config.cfg
+  echo  }; >> config.cfg
+  echo }; >> config.cfg
+
+  PING -n 2 127.0.0.1>nul
+)
+
+:folder
+set Folder=ServerProfiles
+IF not exist %Folder% (
+  echo ==============================
+  echo Creating ServerProfiles Folder
+  echo ==============================
+  echo.
+
+  mkdir %Folder%
+
+  PING -n 2 127.0.0.1>nul
+)
+
+echo ==============================
+echo Server .exe: %svExe%
+echo ==============================
+echo.
+
+
+start "" "%svExe%" -cfg=basic.cfg -config=config.cfg -profiles=ServerProfiles -nosound -port=%svPort% -serverMod=%svMod%;
+PING -n 2 127.0.0.1>nul
+
+echo ==============================
+echo Listening to port: %svPort%
+echo ==============================
+echo.
+
+PING -n 2 127.0.0.1>nul
+
+echo ==============================
+echo Mods: %svMod%
+echo ==============================
+echo.
+
+PING -n 8 127.0.0.1>nul
+@exit
+```
+* Then, save it as startserver.bat and place it inside your Arma 3 server folder  
+* Now, just double click it and the server will start with all the needed mods & config files  
+  
+Obs: Remember to install the <b>vc2015 redist (x86)</b> before starting the server. Otherwise, you won't be able to connect to database  
+Obs2: The batch creates both config & basic CFGs in the root folder if it doesn't found them  
+Obs3: The RPT logs from server are saved in the <b>ServerProfiles</b> inside your Arma 3 server folder  
+  
+  
+  
+#### Linux Server
+<b>-=WIP=-</b>
