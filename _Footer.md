@@ -1,0 +1,2 @@
+<b>Altis Life</b> or <b>[Altis Life RPG]</b> is developed by <b>AsYetUntitled</b> (prior ArmaLife developers), originally created by <b>Tonic</b> AKA TAW_Tonic.
+© 2013-2016 <b>Bohemia Interactive a.s. Arma 3™</b> and <b>Bohemia Interactive®</b> are trademarks or registered trademarks of <b>Bohemia Interactive a.s.</b> All rights reserved.
