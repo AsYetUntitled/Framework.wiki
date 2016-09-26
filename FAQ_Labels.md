@@ -9,6 +9,7 @@ Below is a list of the repository's [custom labels](https://github.com/AsYetUnti
 | `bug-fix` | The pull request fixes a bug. |
 | `duplicate` | The issue or pull request is a duplicate of an existing one. |
 | `enhancement` | The pull request enhances upon an existing feature, function, or other mechanic. The issue suggests or describes an enhancement to the framework.  |
+| `invalid` | The issue or pull request is invalid. The reason will likely be stated in a comment. |
 | `major-bug` | The issue describes a serious bug that is mission breaking. |
 | `merge-conflict` | The pull request has a merge conflict that must be resolved before it can be merged. |
 | `minor-bug` | The issue describes a bug that is not mission breaking. |
