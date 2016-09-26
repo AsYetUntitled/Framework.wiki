@@ -2,7 +2,7 @@
 
 The collaborators of the Framework repository use various labels to help organise [issues](https://help.github.com/articles/about-issues/) and [pull requests](https://help.github.com/articles/about-pull-requests/). 
 
-Below is a list of the repository's custom labels and how they are used: 
+Below is a list of the repository's [custom labels](https://github.com/AsYetUntitled/Framework/labels) and how they are used: 
 
 | Label Name | Description |
 |------------------------|---------------------------------------------|
