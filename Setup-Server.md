@@ -1,6 +1,6 @@
 ### How to setup Altis Life server:
 
-Here, you'll learn how to setup your own server, in both windows and linux environments.
+Here you'll learn how to setup your own server, in both windows and linux environments.
 
 Before starting, you should have both life_server and Altis_Life.Altis packaged as a pbo.  
 You can find it already packaged in [our releases tab] (https://github.com/AsYetUntitled/Framework/releases), or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
