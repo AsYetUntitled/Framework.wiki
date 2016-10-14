@@ -1,11 +1,11 @@
 ### How to setup Altis Life server:
 
-Here, you'll find how to setup your own server, in both windows and linux environments.
+Here, you'll learn how to setup your own server, in both windows and linux environments.
 
-Before starting, you should have both life_server and Altis_Life.Altis packaged as pbo.  
-You can found it already packaged in [our releases tab] (https://github.com/AsYetUntitled/Framework/releases) or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
+Before starting, you should have both life_server and Altis_Life.Altis packaged as a pbo.  
+You can find it already packaged in [our releases tab] (https://github.com/AsYetUntitled/Framework/releases), or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
 
-Also, download extDB2 from [here] (https://github.com/ArmaLife/extDB2/releases). It came with both versions ([Windows] (#windows-server) & [Linux] (#linux-server)).
+Download extDB2 from [here] (https://github.com/ArmaLife/extDB2/releases). It comes with both ([Windows] (#windows-server) & [Linux] (#linux-server)) versions.
   
   
 #### Windows Server
@@ -18,14 +18,14 @@ Also, download extDB2 from [here] (https://github.com/ArmaLife/extDB2/releases).
   
 <b>Step 1: (Installing MySQL server)</b>  
 * Download MariaDB server, install it and take note of your root login and password.
-* After this, open HeidiSQL (Or MySQL WorkBench, or navicat... Heidi is already installed with MariaDB) and start a new session.  
+* Next, open HeidiSQL (Or MySQL WorkBench, or navicat... Heidi is already installed with MariaDB) and start a new session.  
 * After starting the session, go to File > Load SQL File. Then, select the [AltisLife.sql] (https://github.com/AsYetUntitled/Framework/blob/master/altislife.sql) file. It'll open a new tab, then, just select the play button.  
 * Now, refresh it and you'll see a new database in the left, with the name "AltisLife".  
   
   
 <b>Step 2: (Installing Arma 3 Server)</b>  
-<b>This step is only needed if you don't have the Arma 3 client already installed, if so, you can use its directory.</b>  
-* Extract steamcmd to the folder where you want your arma 3 server to be installed.  
+<b>This step is only needed if you don't have the ArmA 3 client already installed, if so, you can use its directory.</b>  
+* Extract steamcmd to the folder where you want your ArmA 3 server to be installed.  
 * Now, double click on it, and it'll start to set the environment.  
 * When it finishes, you'll see a white line starting with "Steam>" in the cmd.  
 * Now do this:
@@ -44,10 +44,10 @@ Steam> quit
   
   
 <b>Step 3: (Installing needed Mods/Mission)</b>  
-* After installing arma 3 server, in the folder where you put steamcmd.exe, go: <b>steamapps > common > Arma 3 Server</b>  
-* Now, create a new folder with name: <b>@life_server</b>, and inside this folder, another one with the name: <b>Addons</b>  
-* Now, go back to Arma 3 Server folder and create one more folder with the name: @extDB2  
-* It should be like that:  
+* After installing your ArmA 3 server, in the folder where you put steamcmd.exe, go: <b>steamapps > common > Arma 3 Server</b>  
+* Afterwards, create a new folder with the name: <b>@life_server</b>, and inside this folder, another one with called: <b>Addons</b>  
+* Now, go back to the ArmA 3 Server folder and create one more folder with named: @extDB2  
+* It should be like this:  
 ```
 Arma 3 Server
 ├ @life_server
@@ -55,8 +55,8 @@ Arma 3 Server
 └ @extDB2
 ```
 * After this, copy the <b>life_server.pbo</b> to <b>@life_server > Addons</b> folder and the <b>Altis_Life.Altis.pbo</b> to <b>MPMissions</b> folder.  
-* And then, open the <b>extDB2-vXX.7z</b> and extract <b>@extDB2 and tbbmalloc.dll</b> in <b>Windows</b> folder to your <b>Arma 3 Server</b> folder.  
-* It should be like that:
+* And then, open <b>extDB2-vXX.7z</b> and extract <b>@extDB2 and tbbmalloc.dll</b>, in the <b>Windows</b> folder, to your <b>ArmA 3 Server</b> folder.  
+* It should be like this:
 ```
 Arma 3 Server
 ├ @life_server
@@ -72,7 +72,7 @@ Arma 3 Server
   
   
 <b>Step 4: (Configuring extDB)</b>  
-* Open the <b>extdb-conf.ini</b> file (Inside <b>@extDB2</b> folder)  
+* Open the <b>extdb-conf.ini</b> file (inside the <b>@extDB2</b> folder)  
 * Inside it, edit this:  
 ```
 [MySQL_Example]
@@ -238,12 +238,12 @@ echo.
 PING -n 8 127.0.0.1>nul
 @exit
 ```
-* Then, save it as startserver.bat and place it inside your Arma 3 server folder  
+* Then, save it as startserver.bat and place it inside your ArmA 3 server folder  
 * Now, just double click it and the server will start with all the needed mods & config files  
   
-Obs: Remember to install the <b>vc2015 redist (x86)</b> before starting the server. Otherwise, you won't be able to connect to database  
-Obs2: The batch creates both config & basic CFGs in the root folder if it doesn't found them  
-Obs3: The RPT logs from server are saved in the <b>ServerProfiles</b> inside your Arma 3 server folder  
+Obs: Remember to install the <b>vc2015 redist (x86)</b> before starting the server. Otherwise, you won't be able to connect to the database.  
+Obs2: The batch creates both config & basic CFGs in the root folder. 
+Obs3: The RPT logs from the server are saved in the <b>ServerProfiles</b>, inside your ArmA 3 server folder.  
   
   
   
