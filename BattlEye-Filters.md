@@ -6,7 +6,7 @@ The latest versions of BattlEye server, service, and client can be found at http
 
 #### What are they and what do they do?
 
-BattlEye filters serve as a customisable and optional extension to [BattlEye](http://www.battleye.com/), the anti-cheat standard for the _Arma_ video game series by [Bohemia Interactive](https://www.bistudio.com/). 
+BattlEye filters serve as a customisable and optional extension to [BattlEye](https://www.battleye.com/), the anti-cheat standard for the _Arma_ video game series by [Bohemia Interactive](https://www.bistudio.com/). 
 
 BattlEye filters scan for specific keywords on all scripts running on the client (scripts.txt) and server-side command parameters (other filters). When a match is detected the filters can be set to perform one of the following actions: 
 
