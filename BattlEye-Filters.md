@@ -2,7 +2,7 @@
 
 This wiki page will serve as a brief guide on how to edit the BattlEye filters. This page is a work-in-progress until specified otherwise. It may contain errors or inaccuracies and only serves as an approximate guide on understanding and editing BattlEye filters. 
 
-The latest versions of BattlEye server, service, and client can be found at http://www.battleye.com/downloads/. 
+The latest versions of BattlEye server, service, and client can be found at https://www.battleye.com/downloads/. 
 
 #### What are they and what do they do?
 
