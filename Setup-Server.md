@@ -5,7 +5,7 @@ Here you'll learn how to setup your own server, in both windows and linux enviro
 Before starting, you should have both life_server and Altis_Life.Altis packaged as a pbo.  
 You can find it already packaged in [our releases tab] (https://github.com/AsYetUntitled/Framework/releases), or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
 
-Download extDB2 from [here] (https://github.com/ArmaLife/extDB2/releases). It comes with both ([Windows] (#windows-server) & [Linux] (#linux-server)) versions.
+Download extDB2 from [here] (https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows] (#windows-server) & [Linux] (#linux-server)) versions.
   
   
 #### Windows Server
