@@ -8,3 +8,4 @@ Pages:    | Info:
 [Contributing](https://github.com/AsYetUntitled/Framework/blob/master/.github/CONTRIBUTING.md)| How to push Altis Life changes
 [BattlEye Filters](https://github.com/AsYetUntitled/Framework/wiki/BattlEye-Filters)| Edit the BattlEye Filters
 [Strings Localisation](https://github.com/AsYetUntitled/Framework/wiki/Strings-Localisation)| Localise a string
+[Troubleshooting](https://github.com/AsYetUntitled/Framework/wiki/Troubleshooting) | Fix your issues
