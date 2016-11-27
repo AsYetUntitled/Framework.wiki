@@ -1,5 +1,3 @@
-# Troubleshooting 
-
 ## extDB2 
 
 ### `"extDB2: Error with Database Connection"` in [arma3server.rpt](https://community.bistudio.com/wiki/Crash_Files#Arma_3): 
