@@ -44,7 +44,7 @@ Real-world example:
     DatabaseName = "altislife"; //Config name that'll be grep in the extdb-conf.ini. Default: [altislife]
 ```
 
-#### 3. Check that [Microsoft Visual C++ 2015 Redistributable (x86)](https://www.microsoft.com/en-au/download/details.aspx?id=48145) is (Windows): 
+#### 3. Check that [Microsoft Visual C++ 2015 Redistributable (x86)](https://www.microsoft.com/en-au/download/details.aspx?id=48145) is installed (Windows): 
 
 Start → Control Panel → Programs → Programs and Features → Microsoft Visual C++ 2015 Redistributable (x86) 
 
