@@ -135,3 +135,38 @@ BEGIN
   DELETE FROM `containers` WHERE `owned` = 0;
 END$$
 ```
+
+***
+***
+
+## extDB3 
+
+### `extDB3: Database Type: altislife: No such node (altislife.IP)` in extDB3 log: 
+
+The node for the altislife database could not be found. 
+
+#### 1. Check that the details in the extdb3-conf.ini file are correct: 
+
+Note that the `databaseName` in `[]` will need to be in all lower case. 
+
+```ini
+[databaseName]
+IP = databaseIP
+Port = databasePort
+Username = databaseUserName
+Password =  databaseUserNamePassword
+Database = databaseName
+```
+
+Real-world example: 
+
+```ini
+[altislife]
+IP = 127.0.0.1
+Port = 3306
+Username = arma3
+Password =  4u2E3Vcvs24Nn6rE
+Database = altislife
+```
+
+***
