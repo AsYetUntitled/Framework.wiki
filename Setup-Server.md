@@ -6,8 +6,9 @@ Before starting, you should have both life_server and Altis_Life.Altis packaged 
 You can find it already packaged in [our releases tab] (https://github.com/AsYetUntitled/Framework/releases), or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
 
 Download extDB2 from [here] (https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows] (#windows-server) & [Linux] (#linux-server)) versions.
-  
-  
+
+Download extDB3 from [Torndeco's Bitbucket repository](https://bitbucket.org/torndeco/extdb3/downloads). **Note: extDB3 is required for Altis Life RPG v5.0.0 as of commit [8de51bd](https://github.com/AsYetUntitled/Framework/tree/8de51bd0d87070a7be64f9c3fc85d1d2922ea178).** 
+
 #### Windows Server
 
 <b>Requirements: </b>
