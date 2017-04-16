@@ -56,14 +56,20 @@ Arma 3 Server
 └ @extDB2
 ```
 * After this, copy the <b>life_server.pbo</b> to <b>@life_server > Addons</b> folder and the <b>Altis_Life.Altis.pbo</b> to <b>MPMissions</b> folder.
+
 <b> -------------------------------------------------- </b>
+
 <b>If you are using 5.0.0+, please note the following:</b>
-5.0.0 and future builds have two different SQMs (for both Altis & Tanoa). If you are downloading from the GitHub itself, these are contained within an 'SQMs' folder, and you must do the following:
-* Open `SQMs` folder*
+
+5.0.0 and future builds have two different SQMs (for both Altis & Tanoa). If you are downloading from the GitHub itself, these are contained within an `SQMs` folder, and you must do the following:
+
+* Open `SQMs` folder
 * Copy SQM for your chosen map
 * Move SQM into `Altis_Life.Altis` (or `Tanoa_Life.Tanoa` etc)
 * Rename SQM to `mission.sqm`
+
 <b> -------------------------------------------------- </b>
+
 * And then, open <b>extDB2-vXX.7z</b> and extract <b>@extDB2 and tbbmalloc.dll</b>, in the <b>Windows</b> folder, to your <b>ArmA 3 Server</b> folder.  
 * It should be like this:
 ```
