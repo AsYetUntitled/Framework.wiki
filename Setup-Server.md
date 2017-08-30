@@ -21,7 +21,9 @@ Download extDB3 from [Torndeco's Bitbucket repository](https://bitbucket.org/tor
 * Download MariaDB server, install it and take note of your root login and password.
 * Next, open HeidiSQL (Or MySQL WorkBench, or navicat... Heidi is already installed with MariaDB) and start a new session.  
 * After starting the session, go to File > Load SQL File. Then, select the [AltisLife.sql] (https://github.com/AsYetUntitled/Framework/blob/master/altislife.sql) file. It'll open a new tab, then, just select the play button.  
-* Now, refresh it and you'll see a new database in the left, with the name "AltisLife".  
+* Now, refresh it and you'll see a new database in the left, with the name "AltisLife".
+
+**Note: If you use MySQL, server version 5.6.5 or higher is required.**
   
   
 <b>Step 2: (Installing Arma 3 Server)</b>  
