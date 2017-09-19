@@ -1,6 +1,47 @@
+## Mission
+
+### `Mission [missionName].[mapName] read from bank.` spam in [arma3server*.rpt](https://community.bistudio.com/wiki/Crash_Files#Arma_3) file
+
+The server does not correctly launch. The arma3server*.rpt log file is filled with this error message. 
+
+```
+Mission Altis_Life.Altis read from bank.
+```
+
+#### 1. Check that the mission.sqm file is in the mission folder (e.g. Altis_Life.Altis.pbo). 
+
+```
+Arma 3 Server
+├ MPMissions
+  └ [missionName].[mapName].pbo
+    └ mission.sqm
+```
+
+#### 2. If not, copy a mission[Altis/Tanoa].sqm file from the /[SQMs](https://github.com/AsYetUntitled/Framework/tree/master/SQMs)/ folder and rename it to mission.sqm
+
+***
+
+### `Warning Message: Script \*\*.* not found` in arma3server*.rpt file
+
+The server does not correctly launch. The arma3server*.rpt log file has this error message. 
+
+```
+Warning Message: Script \life_server\fix_headgear.sqf not found
+```
+
+#### 1. Check that the offending file is actually present in that directory. 
+
+#### 2a. If no, then add the file, re-pack the [PBO](https://community.bistudio.com/wiki/PBO_File_Format) file, and try again.
+
+#### 2b. If yes, then re-pack the PBO file using [PBO Manager](http://www.armaholic.com/page.php?id=16369) and try again.
+
+[FileBank](https://community.bistudio.com/wiki/FileBank) in [Arma 3 Tools](http://store.steampowered.com/app/233800/) is known to incorrectly pack files and folders. 
+
+***
+
 ## extDB2 
 
-### `"extDB2: Error with Database Connection"` in [arma3server.rpt](https://community.bistudio.com/wiki/Crash_Files#Arma_3): 
+### `"extDB2: Error with Database Connection"` in arma3server*.rpt: 
 
 The [extDB2](https://github.com/AsYetUntitled/extDB2/releases) addon is loaded, but a connection to the database cannot be established. 
 
