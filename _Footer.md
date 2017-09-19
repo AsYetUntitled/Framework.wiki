@@ -1,2 +1,3 @@
-<b>Altis Life</b> or <b>[Altis Life RPG]</b> is developed by <b>AsYetUntitled</b> (prior ArmaLife developers), originally created by <b>Tonic</b> AKA TAW_Tonic.
-© 2013-2016 <b>Bohemia Interactive a.s. Arma 3™</b> and <b>Bohemia Interactive®</b> are trademarks or registered trademarks of <b>Bohemia Interactive a.s.</b> All rights reserved.
+**Altis Life RPG** or **ArmA RPG Life** is developed by [**AsYetUntitled**](https://github.com/AsYetUntitled) (prior [ArmaLife](https://github.com/ArmaLife) developers), originally created by [TAWTonic](https://github.com/TAWTonic). 
+
+This website is not affiliated or authorized by Bohemia Interactive a.s. Bohemia Interactive, _ARMA_, _DAYZ_ and all associated logos and designs are trademarks or registered trademarks of Bohemia Interactive a.s. 
