@@ -94,7 +94,7 @@ Arma 3 Server
 ```
 [MySQL_Example]
 Type = MySQL
-Name = Database_Name
+Database = Database_Name
 
 Username = root
 Password = password
@@ -106,7 +106,7 @@ to this:
 ```
 [altislife]
 Type = MySQL
-Name = altislife
+Database = altislife
 
 Username = MyDatabaseLogin
 Password = MyDatabasePassword
@@ -118,7 +118,7 @@ Port = 3306
 ```
 [altislife]
 Type = MySQL
-Name = altislife
+Database = altislife
 
 Username = root
 Password = 123456
