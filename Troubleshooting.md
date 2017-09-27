@@ -211,3 +211,11 @@ Database = altislife
 ```
 
 ***
+
+### `Incorrect table definition; there can be only one TIMESTAMP column with CURRENT_TIMESTAMP in DEFAULT or ON UPDATE clause` in extDB3 log: 
+
+The current version of MySQL does not support the above. 
+
+#### 1. Update MySQL version: 
+
+Update your version of MySQL server to version 5.6.5 or newer. 
