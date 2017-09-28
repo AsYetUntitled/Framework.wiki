@@ -2,8 +2,6 @@
 
 This wiki page will serve as a brief guide on how to edit the BattlEye filters. This page is a work-in-progress until specified otherwise. It may contain errors or inaccuracies and only serves as an approximate guide on understanding and editing BattlEye filters. 
 
-The latest versions of BattlEye server, service, and client can be found at https://www.battleye.com/downloads/. 
-
 #### What are they and what do they do?
 
 BattlEye filters serve as a customisable and optional extension to [BattlEye](https://www.battleye.com/), the anti-cheat standard for the _Arma_ video game series by [Bohemia Interactive](https://www.bistudio.com/). 
