@@ -1,8 +1,8 @@
 ## Labels ##
 
-The collaborators of the Framework repository use various labels to help organise [issues](https://help.github.com/articles/about-issues/) and [pull requests](https://help.github.com/articles/about-pull-requests/). 
+The collaborators of the Framework repository use various labels to help organise [issues](https://help.github.com/articles/about-issues/) and [pull requests](https://help.github.com/articles/about-pull-requests/).
 
-Below is a list of the repository's [custom labels](https://github.com/AsYetUntitled/Framework/labels) and how they are used: 
+Below is a list of the repository's [custom labels](https://github.com/AsYetUntitled/Framework/labels) and how they are used:
 
 | Label Name | Description |
 |------------------------|---------------------------------------------|
@@ -17,5 +17,4 @@ Below is a list of the repository's [custom labels](https://github.com/AsYetUnti
 | `new-feature` | The pull request implements a new feature, function, or other mechanic to the framework. <br/>The issue suggests or describes a new feature, function, or other mechanic. |
 | `pending` | The pull request is pending changes that were suggested by another contributor or framework collaborator. |
 | `question` | The issue is actually a question. |
-| `ready-to-merge` | The pull request has been approved by a collaborator and is ready to be merged by another collaborator. |
 | `suggestion` | The issue suggests a change to the framework. |
