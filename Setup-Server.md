@@ -3,24 +3,29 @@
 Here you'll learn how to setup your own server, in both windows and linux environments.
 
 Before starting, you should have both life_server and Altis_Life.Altis packaged as a pbo.  
-You can find it already packaged in [our releases tab] (https://github.com/AsYetUntitled/Framework/releases), or you can pack it using [pboManager] (http://www.armaholic.com/page.php?id=16369).
+You can find it already packaged in [our releases tab](https://github.com/AsYetUntitled/Framework/releases), or you can pack it using [pboManager](http://www.armaholic.com/page.php?id=16369).
 
-Download extDB2 from [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows] (#windows-server) & [Linux] (#linux-server)) versions.
+Download extDB2 from [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows](#windows-server) & [Linux](#linux-server)) versions.
 
 Download extDB3 from [Torndeco's Bitbucket repository](https://bitbucket.org/torndeco/extdb3/downloads/). **Note: extDB3 is required for Altis Life RPG v5.0.0 as of commit [8de51bd](https://github.com/AsYetUntitled/Framework/tree/8de51bd0d87070a7be64f9c3fc85d1d2922ea178).** 
 
 #### Windows Server
 
 <b>Requirements: </b>
-* MySQL Server / [MariaDB Server] (https://downloads.mariadb.org) (MariaDB is recommended)
-* [Steam CMD] (https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)
-* [vc2015 redist (x86)] (https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe)
+* MySQL Server / [MariaDB Server](https://downloads.mariadb.org) (MariaDB is recommended)
+* [Steam CMD](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)
+* [vc2015 redist (x86)](https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe)
   
   
 <b>Step 1: (Installing MySQL server)</b>  
 * Download MariaDB server, install it and take note of your root login and password.
-* Next, open HeidiSQL (Or MySQL WorkBench, or navicat... Heidi is already installed with MariaDB) and start a new session.  
-* After starting the session, go to File > Load SQL File. Then, select the [AltisLife.sql] (https://github.com/AsYetUntitled/Framework/blob/master/altislife.sql) file. It'll open a new tab, then, just select the play button.  
+* Next, open HeidiSQL (Or MySQL WorkBench, or navicat... Heidi is already installed with MariaDB) and start a new session.
+* Once the session has been started, open [AltisLife.sql](https://github.com/AsYetUntitled/Framework/blob/master/altislife.sql) and edit the string 'changeme' to a password of your choice.
+```
+CREATE USER IF NOT EXISTS `arma3`@`localhost` IDENTIFIED BY 'changeme';
+```
+
+* Once the password has been changed, go to File > Load SQL File. Then, select the [AltisLife.sql](https://github.com/AsYetUntitled/Framework/blob/master/altislife.sql) file. It'll open a new tab, then, just select the play button.  
 * Now, refresh it and you'll see a new database in the left, with the name "AltisLife".
 
 **Note: If you use MySQL, server version 5.6.5 or higher is required.**
