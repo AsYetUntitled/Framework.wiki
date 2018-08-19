@@ -7,7 +7,7 @@ You can find it already packaged in [our releases tab](https://github.com/AsYetU
 
 Download extDB3 from [Torndeco's Bitbucket repository](https://bitbucket.org/torndeco/extdb3/downloads/). **Note: extDB3 is required for Altis Life RPG v5.0.0 as of commit [8de51bd](https://github.com/AsYetUntitled/Framework/tree/8de51bd0d87070a7be64f9c3fc85d1d2922ea178).** 
 
-If you're using a version <=4.4R4, extDB2 can be found [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows](#windows-server) & [Linux](#linux-server)) versions.
+If you're using a version **<=4.4R4**, extDB2 can be found [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows](#windows-server) & [Linux](#linux-server)) versions.
 
 #### Windows Server
 
