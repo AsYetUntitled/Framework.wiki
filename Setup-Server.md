@@ -113,11 +113,13 @@ Port = 3306
 Username = arma3
 Password =  123456
 Database = altislife
-
 ```
 Obs: Use 127.0.0.1 as IP if the MySQL server shares the same machine with arma3server.  
-  
-  
+
+**Note: This step(SQL_Custom) is required of commit [8de51bd](https://github.com/AsYetUntitled/Framework/tree/9b428048bc0de40714f6051b424d109e98ba7838).**
+
+* Open the <b>sql_custom</b> folder and place <b>AL.ini</b> inside.
+
 <b>Step 5: (Starting server)</b>  
 * First, we need to create a batch file. For this, open the notepad, and paste this:
 ```
