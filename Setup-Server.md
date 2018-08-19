@@ -5,9 +5,9 @@ Here you'll learn how to setup your own server, in both windows and linux enviro
 Before starting, you should have both life_server and Altis_Life.Altis packaged as a pbo.  
 You can find it already packaged in [our releases tab](https://github.com/AsYetUntitled/Framework/releases), or you can pack it using [pboManager](http://www.armaholic.com/page.php?id=16369).
 
-Download extDB2 from [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows](#windows-server) & [Linux](#linux-server)) versions.
-
 Download extDB3 from [Torndeco's Bitbucket repository](https://bitbucket.org/torndeco/extdb3/downloads/). **Note: extDB3 is required for Altis Life RPG v5.0.0 as of commit [8de51bd](https://github.com/AsYetUntitled/Framework/tree/8de51bd0d87070a7be64f9c3fc85d1d2922ea178).** 
+
+If you're using a version <=4.4R4, extDB2 can be found [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows](#windows-server) & [Linux](#linux-server)) versions.
 
 #### Windows Server
 
@@ -93,43 +93,27 @@ Arma 3 Server
 ```
   
   
-<b>Step 4: (Configuring extDB)</b>  
-* Open the <b>extdb-conf.ini</b> file (inside the <b>@extDB2</b> folder)  
-* Inside it, edit this:  
-```
-[MySQL_Example]
-Type = MySQL
-Database = Database_Name
-
-Username = root
-Password = password
-
-IP = 127.0.0.1
-Port = 3306
-```
-to this:  
+<b>Step 4: (Configuring extDB3)</b>  
+* Open the <b>extdb3-conf.ini</b> file (inside the <b>@extDB3</b> folder)  
+* Inside it, edit it to resemble this:  
+ 
 ```
 [altislife]
-Type = MySQL
-Database = altislife
-
-Username = MyDatabaseLogin
-Password = MyDatabasePassword
-
 IP = MyDatabaseIP
 Port = 3306
+Username = MyDatabaseLogin
+Password =  MyDatabasePassword
+Database = altislife
 ```
 <b>Example:</b>  
 ```
 [altislife]
-Type = MySQL
-Database = altislife
-
-Username = root
-Password = 123456
-
 IP = 127.0.0.1
 Port = 3306
+Username = arma3
+Password =  123456
+Database = altislife
+
 ```
 Obs: Use 127.0.0.1 as IP if the MySQL server shares the same machine with arma3server.  
   
@@ -145,7 +129,7 @@ echo.
 
 set svExe=arma3server.exe
 set svPort=2302
-set svMod=@life_server;@extDB2;
+set svMod=@life_server;@extDB3;
 
 IF not exist "basic.cfg" (
   echo ==============================
