@@ -125,7 +125,7 @@ echo Starting the Altis Life Server
 echo ==============================
 echo.
 
-set svExe=arma3server.exe
+set svExe=arma3server_x64.exe
 set svPort=2302
 set svMod=@life_server;@extDB3;
 
@@ -224,7 +224,7 @@ echo ==============================
 echo.
 
 
-start "" "%svExe%" -cfg=basic.cfg -config=config.cfg -profiles=ServerProfiles -nosound -port=%svPort% -serverMod=%svMod%;
+start "" "%svExe%" -cfg=basic.cfg -config=config.cfg -profiles=ServerProfiles -nosound -port=%svPort% -serverMod=%svMod% -autoInit;
 PING -n 2 127.0.0.1>nul
 
 echo ==============================
