@@ -15,6 +15,7 @@ If you're using a version **<=4.4R4**, extDB2 can be found [here](https://github
 * MySQL Server / [MariaDB Server](https://downloads.mariadb.org) (MariaDB is recommended)
 * [Steam CMD](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip)
 * [vc2015 redist (x86)](https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x86.exe)
+* [vc2015 redist 64-bit](https://download.microsoft.com/download/9/3/F/93FCF1E7-E6A4-478B-96E7-D4B285925B00/vc_redist.x64.exe) (Only needed if you're running the 64-bit Arma server executable)
   
   
 <b>Step 1: (Installing MySQL server)</b>  
