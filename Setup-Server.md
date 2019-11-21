@@ -7,7 +7,7 @@ You can find it already packaged in [our releases tab](https://github.com/AsYetU
 
 Download extDB3 from [Torndeco's Bitbucket repository](https://bitbucket.org/torndeco/extdb3/downloads/). **Note: extDB3 is required for Altis Life RPG v5.0.0 as of commit [8de51bd](https://github.com/AsYetUntitled/Framework/tree/8de51bd0d87070a7be64f9c3fc85d1d2922ea178).** 
 
-If you're using a version **<=4.4R4**, extDB2 can be found [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows](#windows-server) & [Linux](#linux-server)) versions.
+If you're using a version **<=4.4R4**, extDB2 can be found [here](https://github.com/AsYetUntitled/extDB2/releases). It comes with both ([Windows](#windows-server) & [Linux](#linux-server)) versions. Just replace any mention of extDB3 in this guide with extDB2 and make sure to use the old extDB2-conf.ini format since it differs from extDB3.
 
 #### Windows Server
 
@@ -54,13 +54,13 @@ Steam> quit
 <b>Step 3: (Installing needed Mods/Mission)</b>  
 * After installing your ArmA 3 server, in the folder where you put steamcmd.exe, go: <b>steamapps > common > Arma 3 Server</b>  
 * Afterwards, create a new folder with the name: <b>@life_server</b>, and inside this folder, another one with called: <b>Addons</b>  
-* Now, go back to the ArmA 3 Server folder and create one more folder with named: @extDB2  
+* Now, go back to the ArmA 3 Server folder and create one more folder with named: @extDB3
 * It should be like this:  
 ```
 Arma 3 Server
 ├ @life_server
 | └ Addons
-└ @extDB2
+└ @extDB3
 ```
 * After this, copy the <b>life_server.pbo</b> to <b>@life_server > Addons</b> folder and the <b>Altis_Life.Altis.pbo</b> to <b>MPMissions</b> folder.
 
@@ -77,16 +77,16 @@ Arma 3 Server
 
 <b> -------------------------------------------------- </b>
 
-* And then, open <b>extDB2-vXX.7z</b> and extract <b>@extDB2 and tbbmalloc.dll</b>, in the <b>Windows</b> folder, to your <b>ArmA 3 Server</b> folder.  
+* And then, open <b>extDB3-vXX.7z</b> and extract <b>@extDB3 and tbbmalloc.dll</b>, in the <b>Windows</b> folder, to your <b>ArmA 3 Server</b> folder.  
 * It should be like this:
 ```
 Arma 3 Server
 ├ @life_server
 | └ Addons
 |   └ life_server.pbo
-├ @extDB2
+├ @extDB3
 | ├ extdb-conf.ini
-| └ extDB2.dll
+| └ extDB3.dll
 ├ MPMissions
 | └ Altis_Life.Altis.pbo
 └ tbbmalloc.dll
